@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/3272876394_2480393581_223132457.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/734416844_3949557001_1120115542.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/734416844_1849121790_3403495892.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/734416844_2981107207_2133772521.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/934734605_942243407_2230636467.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/1155713475_2058389196_958526388.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/sphere_volume/1080p60/partial_movie_files/SphereVolume/1320844218_789064381_2783381169.mp4'

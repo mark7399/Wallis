@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2257293077_506843626_223132457.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_4221104193_2276134261.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_438843458_4207844514.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_263727871_2782867084.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_677081510_3830549414.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_4217992463_3228527392.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_374832722_4283259028.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_2865224170_4283259028.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_area/1080p60/partial_movie_files/TriangleAreaProof/2135761390_4217992463_2443750535.mp4'

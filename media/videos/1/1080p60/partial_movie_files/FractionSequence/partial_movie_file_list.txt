@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3529212410_2787402904_223132457.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_1734327179_1195883136.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_1678083243_2873729818.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_1124005655_4241445542.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_2408024828_2351306205.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_2163287755_2517546498.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_134803725_2873457880.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_2408024828_1262386035.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_3418216446_3961341951.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/1/1080p60/partial_movie_files/FractionSequence/3040924799_1839128356_238926175.mp4'

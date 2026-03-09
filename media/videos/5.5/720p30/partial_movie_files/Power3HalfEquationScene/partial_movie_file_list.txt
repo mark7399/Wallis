@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/2634777195_320673697_425368138.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/1587414038_1295674776_2456244514.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/3068769298_3024110984_2073284480.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/896690204_1295674776_1372951272.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/896690204_2180153444_707259775.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5.5/720p30/partial_movie_files/Power3HalfEquationScene/896690204_1219373736_1811205897.mp4'

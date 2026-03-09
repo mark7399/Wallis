@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_zoom/480p15/partial_movie_files/TriangleZoom/4136860091_3998934875_230022574.mp4'

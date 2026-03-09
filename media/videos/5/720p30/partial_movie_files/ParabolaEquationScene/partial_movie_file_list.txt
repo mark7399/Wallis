@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/2634777195_3381987181_2548133098.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/1587414038_1295674776_1595453747.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/3068769298_3024110984_3536787933.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/896690204_1295674776_3998951028.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/896690204_4039961504_2147335734.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/5/720p30/partial_movie_files/ParabolaEquationScene/896690204_1219373736_199730319.mp4'

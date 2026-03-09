@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/2634777195_2684962340_3594839520.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/1587414038_1295674776_1392213974.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/3068769298_3024110984_2835185363.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_1295674776_1348096377.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_433658862_1565700863.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_1436906429_1164736162.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_1705469919_3932446094.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_1436906429_126169432.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_584542798_3523130946.mp4'
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/4/720p30/partial_movie_files/CircleEquationScene/896690204_1219373736_2937042517.mp4'

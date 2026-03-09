@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Desktop/Wallis/media/videos/big_sin_scene/480p15/partial_movie_files/BigSinScene/1584795214_2872842549_2155945971.mp4'

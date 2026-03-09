@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/484382142_587516598_223132457.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_2574473371_3988860767.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_1801467252_3484028167.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_2574473371_4148466029.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_908813036_1464480189.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_2574473371_3960143288.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_3773909373_2790219171.mp4'
+file 'file:E:/Wallis/media/videos/mm/1080p60/partial_movie_files/ExtendedFractionAnimation/701586205_4277570474_952561541.mp4'

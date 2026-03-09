@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "a8685399278d7575",
+    "type": "split",
+    "children": [
+      {
+        "id": "af9ffc7f4ab8f1a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f17e82be095cdda8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "第二章.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "第二章"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7137f5e6c70fc12c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e17fd19837852e69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20c001e325af2d00",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "a168c39894eb73f1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "75e446fbd07bfa3a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "676b64bc19c672f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "e940f40634e2baff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2813922bfdbe9e87",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library).pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library) 的反向链接列表"
+            }
+          },
+          {
+            "id": "ea39fd7c317dc2f2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library).pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library) 的出链列表"
+            }
+          },
+          {
+            "id": "9872d033236a4fff",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "fe737498890447a8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "1bc729f086248b12",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library).pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "The Arithmetic of Infinitesimals  (Wallis, John) (Z-Library) 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "f17e82be095cdda8",
+  "lastOpenFiles": [
+    "css.py",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/701586205_2872842549_1792678688.mp4",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/484382142_776568022_4076219395.mp4",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/701586205_2872842549_1953938341.mp4",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/484382142_120086672_42612061.mp4",
+    "__pycache__/grid_scene.cpython-312.pyc.2374150640656",
+    "__pycache__/grid_scene.cpython-312.pyc.2305427756048",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/701586205_2872842549_685076917.mp4",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/484382142_120086672_2697925595.mp4",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/partial_movie_file_list.txt",
+    "media/videos/grid_scene/1080p60/partial_movie_files/GridScene/701586205_4251783080_2745581806.mp4",
+    "media/Tex/6ecf9f51170c1a70_.svg",
+    "media/Tex/2b7ffb3c38a5a6e0_.svg",
+    "media/Tex/8de07035cb22c903_.svg",
+    "media/Tex/31d3165490bf3404_.svg",
+    "media/Tex/5683d89f396abe50_.svg",
+    "media/Tex/b330e3953bf029d7_.svg",
+    "第一章.md",
+    "生成特定头像.png",
+    "第二章.md",
+    "物理.md",
+    "未命名 4.md",
+    "未命名 3.md",
+    "未命名 2.md",
+    "未命名.md",
+    "第三章.md",
+    "防晕车.md",
+    "生成特定头像 (1).png",
+    "未命名 1.md",
+    "Claude.md",
+    "写给对真理感兴趣的人.md",
+    "qqq/词汇/理工前沿英语/翻译.md",
+    "qqq/词汇/理工前沿英语/U1.md",
+    "qqq/词汇/理工前沿英语/U2.md",
+    "qqq/词汇/理工前沿英语/U3.md",
+    "Final.md",
+    "头像.jpg",
+    "media/Tex/adf16e29a535c45f_.svg",
+    "qqq/词汇/理工前沿英语/熟词生义.md",
+    "qqq/理工前沿英语/U3/陌生词.md",
+    "qqq/理工前沿英语/U3/派生词.md",
+    "U3.md",
+    "圆锥体积公式中的三分之一怎么来的？.md",
+    "GPT-SoVITS/GPT_SoVITS/text/zh_normalization/README.md",
+    "GPT-SoVITS/docs/ja/README.md",
+    "GPT-SoVITS/docs/ja/Changelog_JA.md"
+  ]
+}
