@@ -1,5 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene3_N3/687331032_3287841597_3245209467.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene3_N3/1406430196_2906036683_494674328.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene3_N3/1406430196_625454076_3250257858.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene3_N3/1406430196_1436906429_779839233.mp4'

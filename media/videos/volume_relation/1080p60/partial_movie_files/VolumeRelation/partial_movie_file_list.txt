@@ -1,2 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/volume_relation/1080p60/partial_movie_files/VolumeRelation/645190803_1550607148_745711877.mp4'

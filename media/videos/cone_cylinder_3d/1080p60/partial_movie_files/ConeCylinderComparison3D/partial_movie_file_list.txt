@@ -1,3 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/cone_cylinder_3d/1080p60/partial_movie_files/ConeCylinderComparison3D/533931678_1908586396_2614761437.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/cone_cylinder_3d/1080p60/partial_movie_files/ConeCylinderComparison3D/2783912915_233831863_2157516781.mp4'

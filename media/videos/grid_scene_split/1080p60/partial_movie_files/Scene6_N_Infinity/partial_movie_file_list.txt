@@ -1,7 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/687331032_2308707477_1094373774.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/1406430196_492487326_4119560854.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/1406430196_1295674776_725604978.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/1406430196_593433623_1424686116.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/1406430196_2588735319_4145108869.mp4'
-file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/grid_scene_split/1080p60/partial_movie_files/Scene6_N_Infinity/1406430196_1219373736_332378686.mp4'

@@ -1,2 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/triangle_zoom/1080p60/partial_movie_files/TriangleZoom/2376916549_3998934875_230022574.mp4'
