@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3452577282_1090687822_1146281502.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_3394500337_1713549133.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_4072763617_806085748.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_3394500337_365210061.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_1445600841_1968569435.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_3394500337_3391281631.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_1856116654_2484602599.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_3394500337_375196350.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_1495052444_2143300782.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_3394500337_3295680431.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_243766211_1020878666.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene02_BarChartExponents/3793454935_1236153433_4245681040.mp4'

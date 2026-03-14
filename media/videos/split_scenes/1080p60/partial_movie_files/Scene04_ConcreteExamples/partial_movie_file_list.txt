@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3452577282_4194040994_2358810818.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_2801329242_1969582522.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_3394500337_1935588938.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_2145318648_1689744242.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_3394500337_1043678242.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_1388932442_1843132438.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_3394500337_1790589839.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_881964938_2089827507.mp4'
+file 'file:C:/Users/god/Documents/GitHub/Wallis/media/videos/split_scenes/1080p60/partial_movie_files/Scene04_ConcreteExamples/3793454935_2844360058_166845944.mp4'
