@@ -894,5 +894,86 @@ class Scene7_Ratio(MovingCameraScene):
             Create(brace_down),
             run_time=1.5
         )
-        
+
+        self.wait(2)
+
+        # 9. FadeOut 上下两侧的 =s×大括号（不含大括号右侧的公式/R组）
+        self.play(
+            FadeOut(s_times_label),
+            FadeOut(brace),
+            FadeOut(s_times_label_down),
+            FadeOut(brace_down),
+            run_time=1.0
+        )
+
+        # 10. FadeOut 四分之一圆（圆弧、下方半径、填充面积）、下方白边框，以及y轴
+        self.play(
+            FadeOut(quarter_circle_group),
+            FadeOut(bounding_square),
+            FadeOut(y_axis),
+            run_time=1.0
+        )
+
+        self.wait(1)
+
+        # 11. FadeOut x轴
+        x_axis = grid.get_x_axis()
+        self.play(FadeOut(x_axis), run_time=0.8)
+
+        self.wait(0.5)
+
+        # 12. 手动排版：把各项移动到分式的合适位置
+        cx = 5.5   # 分式水平中心（与相机对齐）
+        frac_center_y = 0.0
+        num_y = frac_center_y + 1.8   # 分子行 y
+        den_y = frac_center_y - 1.8   # 分母行 y
+
+        self.play(
+            formula_1.animate.move_to([cx - 7.0, num_y, 0]),
+            formula_2.animate.move_to([cx - 3.2, num_y, 0]),
+            formula_3.animate.move_to([cx + 0.5, num_y, 0]),
+            dots.animate.move_to([cx + 3.5, num_y, 0]),
+            formula_final.animate.move_to([cx + 5.8, num_y, 0]),
+            R_copies[0].animate.move_to([cx - 7.0, den_y, 0]),
+            R_copies[1].animate.move_to([cx - 3.2, den_y, 0]),
+            R_copies[2].animate.move_to([cx + 0.5, den_y, 0]),
+            v_dots.animate.move_to([cx + 3.5, den_y, 0]),
+            R_copies[3].animate.move_to([cx + 5.8, den_y, 0]),
+            run_time=1.5
+        )
+
+        self.wait(0.3)
+
+        # 13. 添加 + 号（分子和分母）
+        plus_num_1 = MathTex("+").move_to([cx - 5.1, num_y, 0])
+        plus_num_2 = MathTex("+").move_to([cx - 1.3, num_y, 0])
+        plus_num_3 = MathTex("+").move_to([cx + 2.3, num_y, 0])
+        plus_den_1 = MathTex("+").move_to([cx - 5.1, den_y, 0])
+        plus_den_2 = MathTex("+").move_to([cx - 1.3, den_y, 0])
+        plus_den_3 = MathTex("+").move_to([cx + 2.3, den_y, 0])
+
+        self.play(
+            FadeIn(plus_num_1), FadeIn(plus_num_2), FadeIn(plus_num_3),
+            FadeIn(plus_den_1), FadeIn(plus_den_2), FadeIn(plus_den_3),
+            run_time=0.8
+        )
+
+        self.wait(0.3)
+
+        # 14. 添加分数线
+        frac_line = Line(
+            [cx - 8.8, frac_center_y, 0],
+            [cx + 7.5, frac_center_y, 0],
+            color=WHITE, stroke_width=3
+        )
+        self.play(Create(frac_line), run_time=0.8)
+
+        self.wait(0.3)
+
+        # 15. 移动 n→∞ 到分式上方
+        self.play(
+            n_label.animate.move_to([cx, num_y + 2.5, 0]),
+            run_time=0.8
+        )
+
         self.wait(2)

@@ -1,4 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/staircase_area/480p15/partial_movie_files/StaircaseArea/2868255840_2744192981_2560463779.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/staircase_area/480p15/partial_movie_files/StaircaseArea/4114352280_3260512314_1041012583.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/staircase_area/480p15/partial_movie_files/StaircaseArea/4114352280_310462277_1067687277.mp4'

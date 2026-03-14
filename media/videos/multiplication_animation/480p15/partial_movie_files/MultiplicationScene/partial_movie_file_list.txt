@@ -1,5 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/multiplication_animation/480p15/partial_movie_files/MultiplicationScene/1185818338_659889962_223132457.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/multiplication_animation/480p15/partial_movie_files/MultiplicationScene/624642324_4217992463_1691533265.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/multiplication_animation/480p15/partial_movie_files/MultiplicationScene/624642324_1332229429_3313285135.mp4'
-file 'file:C:/Users/god/Desktop/Wallis/media/videos/multiplication_animation/480p15/partial_movie_files/MultiplicationScene/624642324_4217992463_240798925.mp4'
