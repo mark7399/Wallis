@@ -923,57 +923,93 @@ class Scene7_Ratio(MovingCameraScene):
         self.wait(0.5)
 
         # 12. 手动排版：把各项移动到分式的合适位置
-        cx = 5.5   # 分式水平中心（与相机对齐）
-        frac_center_y = 0.0
-        num_y = frac_center_y + 1.8   # 分子行 y
-        den_y = frac_center_y - 1.8   # 分母行 y
+        cx = 5.5
+        frac_center_y = 5.0
+        gap = 0.3   # 相邻元素边缘间距（调这一个参数控制分子项与+号、···与+号的间隔）
 
+        # 用 next_to(buff=gap) 链构建布局参考，自动计算各项真实 x 坐标
+        # 顺序：f1 + f2 + f3 + ··· + f_final（共4个+号）
+        _nf1 = formula_1.copy().move_to(ORIGIN)
+        _np1 = MathTex("+").next_to(_nf1, RIGHT, buff=gap)
+        _nf2 = formula_2.copy().next_to(_np1, RIGHT, buff=gap)
+        _np2 = MathTex("+").next_to(_nf2, RIGHT, buff=gap)
+        _nf3 = formula_3.copy().next_to(_np2, RIGHT, buff=gap)
+        _np3 = MathTex("+").next_to(_nf3, RIGHT, buff=gap)
+        _ndt = MathTex(r"\cdots").next_to(_np3, RIGHT, buff=gap)
+        _np4 = MathTex("+").next_to(_ndt, RIGHT, buff=gap)
+        _nff = formula_final.copy().next_to(_np4, RIGHT, buff=gap)
+        num_ref = VGroup(_nf1, _np1, _nf2, _np2, _nf3, _np3, _ndt, _np4, _nff)
+        num_ref.move_to([cx, 0, 0])  # 先水平居中，y 后单独处理
+
+        # 提取各项 x 坐标
+        x_f1 = _nf1.get_center()[0]
+        x_p1 = _np1.get_center()[0]
+        x_f2 = _nf2.get_center()[0]
+        x_p2 = _np2.get_center()[0]
+        x_f3 = _nf3.get_center()[0]
+        x_p3 = _np3.get_center()[0]
+        x_dt = _ndt.get_center()[0]
+        x_p4 = _np4.get_center()[0]
+        x_ff = _nff.get_center()[0]
+
+        # 分子/分母行 y：以边缘距分数线 0.24 格计算真实中心 y
+        _ref_f = formula_1.copy()
+        _ref_f.next_to([cx, frac_center_y, 0], UP, buff=0.24)
+        num_y = _ref_f.get_center()[1]
+        _ref_r = MathTex("R")
+        _ref_r.next_to([cx, frac_center_y, 0], DOWN, buff=0.24)
+        den_y = _ref_r.get_center()[1]
+
+        # \vdots → \cdots，放置到正确终点位置
+        h_dots_num = MathTex(r"\cdots").move_to([x_dt, num_y, 0])
+        h_dots_den = MathTex(r"\cdots").move_to([x_dt, den_y, 0])
+
+        # 所有元素一步到位；n→∞ 移到分数线左侧 [-5.0, frac_center_y, 0]
         self.play(
-            formula_1.animate.move_to([cx - 7.0, num_y, 0]),
-            formula_2.animate.move_to([cx - 3.2, num_y, 0]),
-            formula_3.animate.move_to([cx + 0.5, num_y, 0]),
-            dots.animate.move_to([cx + 3.5, num_y, 0]),
-            formula_final.animate.move_to([cx + 5.8, num_y, 0]),
-            R_copies[0].animate.move_to([cx - 7.0, den_y, 0]),
-            R_copies[1].animate.move_to([cx - 3.2, den_y, 0]),
-            R_copies[2].animate.move_to([cx + 0.5, den_y, 0]),
-            v_dots.animate.move_to([cx + 3.5, den_y, 0]),
-            R_copies[3].animate.move_to([cx + 5.8, den_y, 0]),
+            formula_1.animate.move_to([x_f1, num_y, 0]),
+            formula_2.animate.move_to([x_f2, num_y, 0]),
+            formula_3.animate.move_to([x_f3, num_y, 0]),
+            FadeOut(dots),
+            FadeIn(h_dots_num),
+            formula_final.animate.move_to([x_ff, num_y, 0]),
+            R_copies[0].animate.move_to([x_f1, den_y, 0]),
+            R_copies[1].animate.move_to([x_f2, den_y, 0]),
+            R_copies[2].animate.move_to([x_f3, den_y, 0]),
+            FadeOut(v_dots),
+            FadeIn(h_dots_den),
+            R_copies[3].animate.move_to([x_ff, den_y, 0]),
+            n_label.animate.move_to([-5.0, frac_center_y, 0]),
             run_time=1.5
         )
 
         self.wait(0.3)
 
-        # 13. 添加 + 号（分子和分母）
-        plus_num_1 = MathTex("+").move_to([cx - 5.1, num_y, 0])
-        plus_num_2 = MathTex("+").move_to([cx - 1.3, num_y, 0])
-        plus_num_3 = MathTex("+").move_to([cx + 2.3, num_y, 0])
-        plus_den_1 = MathTex("+").move_to([cx - 5.1, den_y, 0])
-        plus_den_2 = MathTex("+").move_to([cx - 1.3, den_y, 0])
-        plus_den_3 = MathTex("+").move_to([cx + 2.3, den_y, 0])
+        # 13. 添加 + 号（分子和分母各4个，含 ··· 后的 +）
+        plus_num_1 = MathTex("+").move_to([x_p1, num_y, 0])
+        plus_num_2 = MathTex("+").move_to([x_p2, num_y, 0])
+        plus_num_3 = MathTex("+").move_to([x_p3, num_y, 0])
+        plus_num_4 = MathTex("+").move_to([x_p4, num_y, 0])
+        plus_den_1 = MathTex("+").move_to([x_p1, den_y, 0])
+        plus_den_2 = MathTex("+").move_to([x_p2, den_y, 0])
+        plus_den_3 = MathTex("+").move_to([x_p3, den_y, 0])
+        plus_den_4 = MathTex("+").move_to([x_p4, den_y, 0])
 
         self.play(
-            FadeIn(plus_num_1), FadeIn(plus_num_2), FadeIn(plus_num_3),
-            FadeIn(plus_den_1), FadeIn(plus_den_2), FadeIn(plus_den_3),
+            FadeIn(plus_num_1), FadeIn(plus_num_2), FadeIn(plus_num_3), FadeIn(plus_num_4),
+            FadeIn(plus_den_1), FadeIn(plus_den_2), FadeIn(plus_den_3), FadeIn(plus_den_4),
             run_time=0.8
         )
 
         self.wait(0.3)
 
-        # 14. 添加分数线
+        # 14. 添加分数线（根据实际分式宽度自动确定长度）
+        frac_left  = _nf1.get_left()[0]  - 0.2
+        frac_right = _nff.get_right()[0] + 0.2
         frac_line = Line(
-            [cx - 8.8, frac_center_y, 0],
-            [cx + 7.5, frac_center_y, 0],
+            [frac_left,  frac_center_y, 0],
+            [frac_right, frac_center_y, 0],
             color=WHITE, stroke_width=3
         )
         self.play(Create(frac_line), run_time=0.8)
-
-        self.wait(0.3)
-
-        # 15. 移动 n→∞ 到分式上方
-        self.play(
-            n_label.animate.move_to([cx, num_y + 2.5, 0]),
-            run_time=0.8
-        )
 
         self.wait(2)
